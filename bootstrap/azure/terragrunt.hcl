@@ -6,6 +6,11 @@ include "backend" {
   path = find_in_parent_folders("backend.hcl")
 }
 
+include "global" {
+  path   = find_in_parent_folders("global.hcl")
+  expose = true
+}
+
 locals {
   backend_file_vars       = read_terragrunt_config(find_in_parent_folders("backend.hcl"))
   infra_rg_name           = local.backend_file_vars.locals.resource_group_name
@@ -13,7 +18,7 @@ locals {
 }
 
 inputs = {
-  infra_rg_name           = local.tf_storage_rg_name
+  infra_rg_name           = local.infra_rg_name
   tf_storage_account_name = local.tf_storage_account_name
 }
 

@@ -1,6 +1,6 @@
 locals {
-  resource_group_name  = "az-tf-demo-infra"
-  storage_account_name = "aztfdemo"
+  resource_group_name  = "azure-infra"
+  storage_account_name = "azureinfra2185"
 }
 
 remote_state {

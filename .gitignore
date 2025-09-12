@@ -39,5 +39,6 @@ terraform.rc
 
 # Common files and dirs
 .env
+.env.*
 .tmp
 .idea
